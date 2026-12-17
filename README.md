@@ -1,16 +1,14 @@
-## Hi there 👋
+Ponytown veteran yo | Semi-verbal . IWC | DO NOT COPY, OR COVER (unless close friend) !crowd discomfort! | 
+usually with Fateless, Fate my wonderful boyfriend/partner.
 
-<!--
-**LeviKoi07/LeviKoi07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+try me with your insults, i will not care <3
 
-Here are some ideas to get you started:
+usually okay with people coming up to me! i don't mind . just don't expect me to talk much, when im uncomfortable i tend to go nonverbal.
+INFP-T , level 2 masked autistic . with SPD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+fan of
+Genshin impact / UnstableSMP . etc
+
+<img src="https://i.pinimg.com/736x/8e/2f/23/8e2f23784c2a19fc691a1f7ffe5e388c.jpg" alt="This may contain: an abstract image of red and blue lines"/>
+
+only online 11AM - 9PM EST
